@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Pulse5G — Política de privacidad</title>
+<meta name="description" content="Política de privacidad de Pulse5G. Sin cuenta, sin telemetría, sin recolección de datos." />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0.5' x2='1' y2='0.5'><stop offset='0' stop-color='%230A84FF'/><stop offset='1' stop-color='%235AC8FA'/></linearGradient></defs><g fill='none' stroke='url(%23g)' stroke-linecap='round'><circle cx='32' cy='32' r='5' fill='url(%23g)' stroke='none'/><path stroke-width='3.4' d='M22 22 Q 14 32, 22 42'/><path stroke-width='3.4' d='M42 22 Q 50 32, 42 42'/><path stroke-width='2.6' d='M15 16 Q 5 32, 15 48'/><path stroke-width='2.6' d='M49 16 Q 59 32, 49 48'/></g></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#000; --fg:#f5f5f7; --fg-muted:#9a9aa2; --fg-faint:#6a6a72;
+    --card:#141417; --hairline:rgba(255,255,255,.08);
+    --brand:#0A84FF; --brand-400:#3d9dff; --brand-300:#5AC8FA;
+    --font-sans:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+    --font-mono:'JetBrains Mono',ui-monospace,monospace;
+  }
+  @media (prefers-color-scheme: light){
+    :root{ --bg:#fff; --fg:#1d1d1f; --fg-muted:#6b6b73; --fg-faint:#a0a0a8; --card:#f4f4f6; --hairline:rgba(0,0,0,.08); }
+  }
+  *{ box-sizing:border-box }
+  html,body{ margin:0; padding:0; }
+  body{
+    background:var(--bg); color:var(--fg);
+    font-family:var(--font-sans);
+    font-size:16px; line-height:1.6;
+    -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+    letter-spacing:-0.005em;
+  }
+  .wrap{ max-width:720px; margin:0 auto; padding:64px 24px 96px; }
+  .back{ display:inline-flex; align-items:center; gap:8px; color:var(--brand-400); text-decoration:none; font-size:14px; font-weight:500; margin-bottom:40px; }
+  .back:hover{ color:var(--brand-300) }
+  .eyebrow{ font-size:12px; color:var(--brand-400); font-weight:600; letter-spacing:.08em; text-transform:uppercase; margin-bottom:12px; }
+  h1{ font-size:clamp(32px,4.5vw,44px); letter-spacing:-0.03em; line-height:1.1; margin:0 0 12px; font-weight:700; }
+  .lede{ color:var(--fg-muted); font-size:18px; margin:0 0 40px; }
+  h2{ font-size:20px; letter-spacing:-0.01em; margin:36px 0 10px; font-weight:600; }
+  p{ color:var(--fg); margin:0 0 14px; }
+  p.muted{ color:var(--fg-muted); }
+  ul{ color:var(--fg); padding-left:20px; margin:0 0 14px; }
+  ul li{ margin-bottom:6px; }
+  a{ color:var(--brand-400); }
+  .card{ background:var(--card); border:1px solid var(--hairline); border-radius:16px; padding:20px 22px; margin:20px 0; }
+  .card p:last-child{ margin-bottom:0 }
+  .meta{ font-family:var(--font-mono); font-size:12px; color:var(--fg-faint); margin-top:48px; padding-top:20px; border-top:1px solid var(--hairline); }
+  hr{ border:0; border-top:1px solid var(--hairline); margin:32px 0 }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="Landing Page.html">← Volver a Pulse5G</a>
+
+  <div class="eyebrow">Legal</div>
+  <h1>Política de privacidad</h1>
+  <p class="lede">Pulse5G es una app local. No recolecta datos personales, no requiere cuenta y no envía telemetría.</p>
+
+  <div class="card">
+    <p><b>Resumen rápido:</b> todo lo que ves en la app se queda en tu dispositivo y tu red local. Nosotros (los desarrolladores) no vemos nada.</p>
+  </div>
+
+  <h2>Datos que no recolectamos</h2>
+  <ul>
+    <li>No hay cuentas de usuario.</li>
+    <li>No hay analítica, tracking ni identificadores publicitarios.</li>
+    <li>No enviamos información a servidores propios ni de terceros.</li>
+    <li>No accedemos a tu ubicación, contactos, cámara, micrófono ni fotos.</li>
+  </ul>
+
+  <h2>Datos que procesa la app (localmente)</h2>
+  <p>Para cumplir su función, Pulse5G se comunica <b>exclusivamente</b> con tu router Huawei 5G CPE Pro 2 (H122-573) dentro de tu red local. Procesa:</p>
+  <ul>
+    <li>Métricas de señal (RSRP, RSRQ, SINR, RSSI, banda, PCI, Cell ID, etc.).</li>
+    <li>Estadísticas de tráfico del router.</li>
+    <li>Información del dispositivo: modelo, versión de firmware, estado de conexión.</li>
+    <li>Credenciales de acceso al router (usuario y contraseña), almacenadas en el Keychain del dispositivo.</li>
+  </ul>
+  <p class="muted">Esta información nunca sale de tu dispositivo ni de tu red local.</p>
+
+  <h2>Almacenamiento</h2>
+  <p>Preferencias de la app (tema, ajustes, historial de métricas reciente) se guardan localmente usando las APIs estándar del sistema (UserDefaults, Keychain). Se borran al desinstalar la app.</p>
+
+  <h2>Terceros</h2>
+  <p>Pulse5G no integra SDKs de terceros para analítica, publicidad ni tracking. La distribución en App Store implica que Apple recibe métricas agregadas de descargas y fallos según su <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">política de privacidad</a>; esto es independiente de la app.</p>
+
+  <h2>Permisos</h2>
+  <p>La app solo solicita acceso a la red local para conectarse con tu router. No requiere ningún otro permiso.</p>
+
+  <h2>Menores</h2>
+  <p>Pulse5G no está dirigida a menores de 13 años y no recolecta deliberadamente datos de menores.</p>
+
+  <h2>Cambios</h2>
+  <p>Si actualizamos esta política, publicaremos la nueva versión en esta misma página e indicaremos la fecha.</p>
+
+  <h2>Contacto</h2>
+  <p>Desarrollado por <b>mrcr</b> (Estudio sanri.labs). Para consultas sobre privacidad: <a href="mailto:privacy@sanri.labs">privacy@sanri.labs</a>.</p>
+
+  <div class="meta">
+    Última actualización: 2026-04-21 · Pulse5G v1.1 · Proyecto independiente, sin afiliación con Huawei.
+  </div>
+</div>
+</body>
+</html>
