@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pulse5g.patagua.dev/sitemap.xml
