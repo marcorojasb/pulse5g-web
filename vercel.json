@@ -12,6 +12,12 @@
       "permanent": true
     },
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "pulse5g.vercel.app" }],
+      "destination": "https://pulse5g.patagua.dev/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "pulse5g.vercel.app" }],
       "destination": "https://pulse5g.patagua.dev/:path*",
