@@ -1,5 +1,39 @@
 {
   "framework": null,
   "buildCommand": "",
-  "outputDirectory": "."
+  "outputDirectory": ".",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/privacy.html",
+      "has": [{ "type": "host", "value": "pulse5g.vercel.app" }],
+      "destination": "https://pulse5g.patagua.dev/privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "pulse5g.vercel.app" }],
+      "destination": "https://pulse5g.patagua.dev/:path*",
+      "permanent": true
+    },
+    { "source": "/privacy.html", "destination": "/privacidad", "permanent": true },
+    { "source": "/privacy", "destination": "/privacidad", "permanent": true },
+    { "source": "/support", "destination": "/soporte", "permanent": true },
+    { "source": "/index.html", "destination": "/", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "DENY" }
+      ]
+    },
+    {
+      "source": "/assets/img/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+    }
+  ]
 }

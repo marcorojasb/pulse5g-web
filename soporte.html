@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Soporte · Pulse5G</title>
+<meta name="description" content="Ayuda de Pulse5G: routers compatibles, inicio de sesión, permiso de red local, alineación de antena y contacto.">
+<link rel="canonical" href="https://pulse5g.patagua.dev/soporte">
+<meta name="apple-itunes-app" content="app-id=6762325498">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pulse5G">
+<meta property="og:title" content="Soporte · Pulse5G">
+<meta property="og:description" content="Respuestas rápidas y cómo escribirnos.">
+<meta property="og:url" content="https://pulse5g.patagua.dev/soporte">
+<meta property="og:image" content="https://pulse5g.patagua.dev/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="/assets/css/site.css?v=1.7.0">
+<script src="/assets/js/site.js?v=1.7.0" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="/" aria-label="Pulse5G, inicio">
+      <picture>
+        <source srcset="/assets/img/icon-dark-256.webp" media="(prefers-color-scheme: dark)">
+        <img src="/assets/img/icon-light-256.webp" width="28" height="28" alt="">
+      </picture>
+      <span>Pulse5G</span>
+    </a>
+    <nav class="nav-links" aria-label="Secciones">
+      <a href="/#funciones">Funciones</a>
+      <a href="/#compatibilidad">Compatibilidad</a>
+      <a href="/soporte" aria-current="page">Soporte</a>
+    </nav>
+    <a class="btn btn-small" href="https://apps.apple.com/app/pulse5g/id6762325498">Descargar</a>
+  </div>
+</header>
+
+<main id="main" class="doc">
+  <div class="wrap narrow">
+    <h1>Soporte</h1>
+    <p class="lead">Respuestas rápidas y cómo escribirnos.</p>
+
+    <div class="contact">
+      <div>
+        <strong>Escríbenos</strong>
+        <span>Cuéntanos el modelo de tu router, la versión de la app y qué pasó.</span>
+      </div>
+      <a class="btn" href="mailto:soporte@patagua.dev?subject=Pulse5G">soporte@patagua.dev</a>
+    </div>
+
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq">
+      <details open>
+        <summary>¿Con qué routers funciona?</summary>
+        <div class="answer">
+          <ul>
+            <li><b>Huawei 5G CPE Pro 2 (H122):</b> probado, todas las funciones.</li>
+            <li><b>Otros Huawei con interfaz HiLink</b> (5G CPE, CPE Pro, serie B 4G, Mobile WiFi): las mismas funciones, marcadas como «No verificado».</li>
+            <li><b>ZTE con interfaz web goform</b> (MC801A, MC888, MC889 y similares): compatibilidad básica, solo lectura de señal, tráfico y datos del equipo.</li>
+          </ul>
+          <p>Otras marcas no son compatibles. Puedes recorrer toda la app en modo demo antes de conectar tu router.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>No puedo iniciar sesión en el router</summary>
+        <div class="answer">
+          <ul>
+            <li>Conecta tu iPhone, iPad o Mac a la red del router, por Wi‑Fi o cable.</li>
+            <li>Usa el usuario y la contraseña de <b>administración</b> del router, los mismos de su página web. No es la clave del Wi‑Fi.</li>
+            <li>Revisa la dirección del router: Huawei suele usar <b>192.168.8.1</b> y ZTE <b>192.168.0.1</b>.</li>
+            <li>Si el router bloqueó la cuenta por intentos fallidos, la app te dice cuánto esperar. Espera ese tiempo antes de volver a intentar.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details>
+        <summary>La app no encuentra el router</summary>
+        <div class="answer">
+          <p>Pulse5G necesita el permiso de red local para hablar con tu router.</p>
+          <ul>
+            <li><b>iPhone y iPad:</b> Ajustes › Privacidad y seguridad › Red local › activa Pulse5G.</li>
+            <li><b>Mac:</b> Ajustes del Sistema › Privacidad y seguridad › Red local › activa Pulse5G.</li>
+            <li>Si usas una VPN, prueba sin ella.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details>
+        <summary>¿Pulse5G cambia la configuración de mi router?</summary>
+        <div class="answer">
+          <p>Solo cuando tú lo pides, en Red móvil y Pruebas (routers Huawei). Antes de cada cambio guarda la configuración y después comprueba que haya internet. Si no hay, la revierte sola.</p>
+          <p>En routers ZTE la app solo lee. Pulse5G nunca reinicia el router por su cuenta.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>¿Qué significan RSRP, RSRQ y SINR?</summary>
+        <div class="answer">
+          <ul>
+            <li><b>RSRP (potencia):</b> cuánta señal llega. Más cerca de cero es mejor: −80 dBm es mejor que −110 dBm.</li>
+            <li><b>RSRQ (calidad):</b> qué tan limpia llega la señal frente a la interferencia.</li>
+            <li><b>SINR (señal/ruido):</b> cuánto destaca la señal sobre el ruido. Más alto es mejor.</li>
+          </ul>
+          <p>La app muestra cada valor como Buena, Regular o Débil. Toca ⓘ para ver qué significa.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>¿Cómo alineo la antena?</summary>
+        <div class="answer">
+          <p>Toca «Alinear la antena» en Inicio, o abre Señal › Alineación. Mueve o gira el router de a poco y espera unos segundos en cada posición: la app marca tu mejor valor. Fíjate primero en señal/ruido (SINR).</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>¿Qué necesito para usarla?</summary>
+        <div class="answer">
+          <p>iOS 26, iPadOS 26 o macOS 26, o posteriores. Además, estar en la red del router y conocer su contraseña de administración.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>¿Pulse5G recopila mis datos?</summary>
+        <div class="answer">
+          <p>No. No hay cuentas, servidores propios ni rastreo. Lee la <a href="/privacidad">política de privacidad</a>.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <nav aria-label="Pie de página">
+      <a href="/">Inicio</a>
+      <a href="/soporte" aria-current="page">Soporte</a>
+      <a href="/privacidad">Privacidad</a>
+      <a href="https://apps.apple.com/app/pulse5g/id6762325498">App Store</a>
+    </nav>
+    <p>© 2026 patagua.dev. Proyecto independiente, sin afiliación con Huawei ni con ZTE.</p>
+    <p>App Store es una marca de servicio de Apple Inc.</p>
+  </div>
+</footer>
+</body>
+</html>
